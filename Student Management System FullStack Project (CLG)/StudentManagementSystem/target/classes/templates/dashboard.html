@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html  xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard | Student Management System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #4e73df, #1cc88a);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .dashboard {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 900px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        }
+
+        .dashboard h1 {
+            text-align: center;
+            color: #2e59d9;
+            margin-bottom: 30px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            color: #fff;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s ease;
+            text-decoration: none;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+        }
+
+        .create { background: linear-gradient(135deg, #1cc88a, #17a673); }
+        .viewone { background: linear-gradient(135deg, #36b9cc, #2c9faf); }
+        .viewall { background: linear-gradient(135deg, #4e73df, #224abe); }
+
+        .back-btn {
+            margin-top: 35px;
+            text-align: center;
+        }
+
+        .back-btn a {
+            text-decoration: none;
+            padding: 12px 35px;
+            border-radius: 25px;
+            font-weight: bold;
+            color: #fff;
+            background: linear-gradient(135deg, #858796, #6c757d);
+            transition: 0.3s;
+        }
+
+        .back-btn a:hover {
+            background: linear-gradient(135deg, #6c757d, #5a5c69);
+        }
+    </style>
+</head>
+<body>
+
+<div class="dashboard">
+    <h1>Student Dashboard</h1>
+
+    <div class="grid">
+        <!-- Update links according to your Spring mappings -->
+        <a href="/create" class="card create">Create Student</a>
+        <a href="/viewStudentSearch" class="card viewone">View Student</a>
+        <a href="/viewlist" class="card viewall">View All Students</a>
+    </div>
+
+    <div class="back-btn">
+        <a href="/">⬅ Back to Index</a>
+    </div>
+</div>
+
+</body>
+</html>

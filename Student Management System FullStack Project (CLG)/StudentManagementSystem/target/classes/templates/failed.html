@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Failed</title>
+
+  <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #e74a3b, #be2617);
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .box {
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            text-align: center;
+            width: 400px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+        }
+
+        h2 {
+            color: #e74a3b;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #555;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 22px;
+            background: #e74a3b;
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: bold;
+            margin: 5px;
+        }
+
+        .btn:hover {
+            background: #be2617;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+  <h2>❌ Failed to Save Student</h2>
+  <p>Something went wrong. Please try again.</p>
+
+  <a href="/create" class="btn">Try Again</a>
+  <a href="/dashboard" class="btn">Back to Dashboard</a>
+</div>
+
+</body>
+</html>

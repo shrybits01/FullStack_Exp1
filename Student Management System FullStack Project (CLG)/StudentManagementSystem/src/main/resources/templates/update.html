@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Update Student</title>
+
+  <style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #4e73df, #1cc88a);
+        padding: 30px;
+    }
+
+    .form-container {
+        background: #fff;
+        max-width: 800px;
+        margin: auto;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #2e59d9;
+    }
+
+    .row {
+        display: flex;
+        gap: 15px;
+    }
+
+    .row input, select, textarea {
+        width: 100%;
+    }
+
+    label {
+        font-weight: bold;
+        margin-top: 12px;
+        display: block;
+    }
+
+    input, select, textarea {
+        padding: 10px;
+        margin-top: 5px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+
+    input[readonly] {
+        background: #f2f2f2;
+        cursor: not-allowed;
+    }
+
+    textarea {
+        resize: none;
+    }
+
+    .btn-group {
+        display: flex;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    button {
+        flex: 1;
+        padding: 12px;
+        border: none;
+        font-size: 16px;
+        border-radius: 6px;
+        cursor: pointer;
+        color: white;
+    }
+
+    .update-btn { background: #f6c23e; color:black; }
+    .reset-btn { background: #858796; }
+    .back-btn { background: #6c757d; }
+
+    .update-btn:hover { background: #dda20a; }
+    .reset-btn:hover { background: #6c757d; }
+    .back-btn:hover { background: #5a5c69; }
+  </style>
+</head>
+
+<body>
+
+<div class="form-container">
+  <h2>Update Student</h2>
+
+  <form id="updateForm" method="post" action="update">
+
+    <!-- READ ONLY -->
+    <label>Name</label>
+    <input type="text" id="name" readonly>
+
+    <label>Father Name</label>
+    <input type="text" id="fatherName" readonly>
+
+    <div class="row">
+      <div>
+        <label>Age</label>
+        <input type="number" id="age" required>
+      </div>
+
+      <div>
+        <label>Date of Birth</label>
+        <input type="date" id="dateOfBirth" readonly>
+      </div>
+    </div>
+
+    <label>Contact Number</label>
+    <input type="number" id="contactNo">
+
+    <label>Gender</label>
+    <select id="gender">
+      <option value="M">Male</option>
+      <option value="F">Female</option>
+      <option value="O">Other</option>
+    </select>
+
+    <label>Email</label>
+    <input type="email" id="email">
+
+    <label>Additional Comment</label>
+    <textarea id="additionalComment" rows="3"></textarea>
+
+    <h3>Address Details</h3>
+
+    <div class="row">
+      <div>
+        <label>House No</label>
+        <input type="number" id="houseNo">
+      </div>
+
+      <div>
+        <label>Pin Code</label>
+        <input type="number" id="pinCode">
+      </div>
+    </div>
+
+    <label>Village</label>
+    <input type="text" id="village">
+
+    <label>District</label>
+    <input type="text" id="district" required>
+
+    <label>State</label>
+    <input type="text" id="state" required>
+
+    <label>Country</label>
+    <input type="text" id="country" required>
+
+    <div class="btn-group">
+      <button type="submit" class="update-btn">Update Student</button>
+      <button type="reset" class="reset-btn">Reset</button>
+      <button type="button" class="back-btn" onclick="goDashboard()">⬅ Back</button>
+    </div>
+
+  </form>
+</div>
+
+<script src="/js/updateStudent.js"></script>
+</body>
+</html>

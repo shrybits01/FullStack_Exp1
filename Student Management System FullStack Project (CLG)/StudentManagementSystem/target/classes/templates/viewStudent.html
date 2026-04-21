@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile</title>
+
+  <style>
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg,#4e73df,#1cc88a);
+    padding: 30px;
+}
+
+.card {
+    background: white;
+    max-width: 800px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.2);
+}
+
+img {
+    width: 140px;
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+label { font-weight: bold; }
+
+.btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.update { background: #f6c23e; color:black; }
+.delete { background: #e74a3b; }
+.back { background: #6c757d; }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <img src="/images/students.png">
+
+  <h2 id="name" style="text-align:center;"></h2>
+
+  <hr>
+
+  <h3>Personal Details</h3>
+  <div class="row">
+    <p><label>ID:</label> <span id="sid"></span></p>
+    <p><label>Father Name:</label> <span id="father"></span></p>
+    <p><label>Age:</label> <span id="age"></span></p>
+    <p><label>DOB:</label> <span id="dob"></span></p>
+    <p><label>Gender:</label> <span id="gender"></span></p>
+    <p><label>Contact:</label> <span id="contact"></span></p>
+    <p><label>Email:</label> <span id="email"></span></p>
+  </div>
+
+  <h3>Address</h3>
+  <div class="row">
+    <p><label>House No:</label> <span id="house"></span></p>
+    <p><label>Pin Code:</label> <span id="pin"></span></p>
+    <p><label>Village:</label> <span id="village"></span></p>
+    <p><label>District:</label> <span id="district"></span></p>
+    <p><label>State:</label> <span id="state"></span></p>
+    <p><label>Country:</label> <span id="country"></span></p>
+  </div>
+
+  <h3>Additional Comment</h3>
+  <p id="comment"></p>
+
+  <br>
+
+  <button class="btn update" onclick="updateStudent()">Update</button>
+  <button class="btn delete" onclick="deleteStudent()">Delete</button>
+  <button class="btn back" onclick="goDashboard()">⬅ Dashboard</button>
+
+</div>
+
+<script src="/js/viewStudent.js"></script>
+</body>
+</html>

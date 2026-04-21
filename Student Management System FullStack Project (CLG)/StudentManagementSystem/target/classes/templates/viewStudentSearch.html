@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Search Student</title>
+
+    <style>
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 35px 30px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.25);
+}
+
+.card h2 {
+    margin-bottom: 6px;
+    color: #2e59d9;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+input {
+    width: 92%;
+    padding: 10px 12px;
+    font-size: 14px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+    box-sizing: border-box;   /* ✅ IMPORTANT */
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+
+input:focus {
+    border-color: #4e73df;
+    box-shadow: 0 0 0 3px rgba(78, 115, 223, 0.25);
+}
+
+.btn-group {
+    margin-top: 22px;
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 14px;
+    border: none;
+    border-radius: 22px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s, background 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+.btn-view {
+    background: linear-gradient(135deg, #4e73df, #224abe);
+    color: #fff;
+}
+
+.btn-back {
+    background: linear-gradient(135deg, #858796, #6c757d);
+    color: #fff;
+}
+
+#error {
+    margin-top: 16px;
+    color: #e74a3b;
+    font-weight: 500;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h2>Find Student</h2>
+    <p class="subtitle">Enter a student ID to view details</p>
+
+    <input type="number" id="studentId" placeholder="Enter Student ID">
+
+    <div class="btn-group">
+        <button class="btn-view" onclick="searchStudent()">View</button>
+        <button class="btn-back" onclick="goDashboard()">⬅ Dashboard</button>
+    </div>
+
+    <p id="error"></p>
+</div>
+
+<script src="/js/viewStudentSearch.js"></script>
+</body>
+</html>

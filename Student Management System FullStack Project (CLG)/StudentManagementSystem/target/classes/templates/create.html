@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Create Student</title>
+
+  <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #4e73df, #1cc88a);
+            padding: 30px;
+        }
+
+        .form-container {
+            background: #fff;
+            max-width: 800px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #2e59d9;
+        }
+
+        .row {
+            display: flex;
+            gap: 15px;
+        }
+
+        .row input, select, textarea {
+            width: 100%;
+        }
+
+        label {
+            font-weight: bold;
+            margin-top: 12px;
+            display: block;
+        }
+
+        input, select, textarea {
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 12px;
+            background: #4e73df;
+            color: #fff;
+            border: none;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #2e59d9;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+  <h2>Create Student</h2>
+
+  <form id="studentForm" method="post" action="/create">
+
+    <label>Name</label>
+    <input type="text" name="name" id="name" required>
+
+    <label>Father Name</label>
+    <input type="text"  name="fatherName" id="fatherName" required>
+
+    <div class="row">
+      <div>
+        <label>Age</label>
+        <input type="number" name="age" id="age" required>
+      </div>
+
+      <div>
+        <label>Date of Birth</label>
+        <input type="date" name="dateOfBirth" id="dateOfBirth">
+      </div>
+    </div>
+
+    <label>Contact Number</label>
+    <input type="number" name="contactNo" id="contactNo">
+
+    <label>Gender</label>
+    <select id="gender" name="gender">
+      <option value="M">Male</option>
+      <option value="F">Female</option>
+      <option value="O">Other</option>
+    </select>
+
+    <label>Email</label>
+    <input type="email" name="email" id="email">
+
+    <label>Additional Comment</label>
+    <textarea id="additionalComment" name="additionalComment" rows="3"></textarea>
+
+    <h3>Address Details</h3>
+
+    <div class="row">
+      <div>
+        <label>House No</label>
+        <input type="number" name="address.houseNo" id="houseNo">
+      </div>
+
+      <div>
+        <label>Pin Code</label>
+        <input type="number" name="address.pinCode" id="pinCode">
+      </div>
+    </div>
+
+    <label>Village</label>
+    <input type="text" name="address.village" id="village">
+
+    <label>District</label>
+    <input type="text" name="address.district" id="district" required>
+
+    <label>State</label>
+    <input type="text" name="address.state" id="state" required>
+
+    <label>Country</label>
+    <input type="text" name="address.country" id="country" required>
+
+    <div style="display:flex; gap:15px; margin-top:20px;">
+
+      <!-- Save -->
+      <button type="submit" >Save Student</button>
+
+      <!-- Clear form -->
+      <button type="reset" style="background:#858796;">Clear</button>
+
+      <!-- Back -->
+      <button type="button"
+              onclick="history.back()"
+              style="background:#6c757d;">
+        ⬅ Back
+      </button>
+
+    </div>
+
+  </form>
+</div>
+
+<script src="/js/createStudent.js"></script>
+
+</body>
+</html>
